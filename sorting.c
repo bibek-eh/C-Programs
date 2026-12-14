@@ -23,7 +23,7 @@ void main()
             }
         }
     }
-    // To print the Sorted elemants in ascending order
+    // To print the Sorted elements in ascending order
     printf("The sorted numbers are :-\n");
     for (i = 0; i < n; i++)
     {
